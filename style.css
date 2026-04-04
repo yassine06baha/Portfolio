@@ -152,6 +152,12 @@ ul { padding-left: 1.1rem; }
 .section-title {
   margin-bottom: 1.4rem;
 }
+.section-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1rem;
+}
 .section-title p {
   margin: 0 0 .35rem;
   color: var(--primary);
@@ -163,6 +169,10 @@ ul { padding-left: 1.1rem; }
 .section-title h2 {
   margin: 0;
   font-size: clamp(1.8rem, 3vw, 2.6rem);
+}
+.section-link {
+  color: var(--primary);
+  font-weight: 700;
 }
 
 .card {
@@ -178,6 +188,46 @@ ul { padding-left: 1.1rem; }
 }
 .skills-grid {
   grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.projects-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.project-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 280px;
+}
+.project-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+.project-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  background: #dbeafe;
+  color: var(--primary-dark);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+.project-date {
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+.project-card p {
+  margin-top: 0;
+  color: var(--muted);
+}
+.project-link {
+  margin-top: auto;
+  color: var(--primary);
+  font-weight: 700;
 }
 .skill-card h3,
 .formation-grid h3,
@@ -241,12 +291,14 @@ ul { padding-left: 1.1rem; }
 @media (max-width: 920px) {
   .hero-content,
   .skills-grid,
+  .projects-grid,
   .formation-grid,
   .two-cols {
     grid-template-columns: 1fr;
   }
   .footer-content,
   .timeline-head,
+  .section-title-row,
   .nav {
     flex-direction: column;
     align-items: flex-start;
